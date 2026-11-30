@@ -178,3 +178,25 @@ console.log(x+y);
 }
 sum(10)
 
+// hoisting
+
+function greet (){
+    console.log("heloo js");
+    
+}
+sum(10)
+
+var b;
+console.log(a);
+
+var a =10
+
+console.log(a);
+
+console.log(i);
+let i = 20
+
+console.log(c);
+const c = 20
+
+
