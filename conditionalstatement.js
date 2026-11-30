@@ -153,8 +153,28 @@
 // let result = (i>=1000) ? "free shipping" : (i<=1000) ? "charge is 100" :
 // console.log(result);
 
-let x = 10 
-let result = (x>0) ? "positive number" : (x<0) ? "negative number" : "zero"
-console.log(result);
+// let x = 10 
+// let result = (x>0) ? "positive number" : (x<0) ? "negative number" : "zero"
+// console.log(result);
 
+
+// function declaration and function expressioin
+
+function greet(){
+    console.log("helo js");
+    
+}
+greet()
+
+var sayHai = function(){
+    console.log("hai heloooo");
+    
+}
+
+sayHai()
+
+var sum = function (x,y=40){
+console.log(x+y);
+}
+sum(10)
 
