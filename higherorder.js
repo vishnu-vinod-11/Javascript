@@ -7,10 +7,11 @@
 // }
 // user(greet)
 
-function double(x){
-    return x*2
-}
-function applyOperation(x,operaation){
-    return operaation(x)
-}
-console.log(applyOperation(5,double));
+// function double(x){
+//     return x*2
+// }
+// function applyOperation(x,operaation){
+//     return operaation(x)
+// }
+// console.log(applyOperation(5,double));
+
