@@ -1,8 +1,16 @@
-function greet (name){
-    console.log(name);
+// function greet (name){
+//     console.log(name);
     
+// }
+// function user(callback){
+//     callback("anu")
+// }
+// user(greet)
+
+function double(x){
+    return x*2
 }
-function user(callback){
-    callback("anu")
+function applyOperation(x,operaation){
+    return operaation(x)
 }
-user(greet)
+console.log(applyOperation(5,double));
