@@ -1,13 +1,13 @@
-function house() {
-    let room = "pillow";
+// function house() {
+//     let room = "pillow";
 
-    function bed () {
-        console.log(room);
+//     function bed () {
+//         console.log(room);
         
-    }
+//     }
 
-    return bed;
+//     return bed;
 
-}
-let result = house()
-result();
+// }
+// let result = house()
+// result();
