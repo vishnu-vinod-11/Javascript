@@ -21,13 +21,24 @@
 // console.log(Object.entries(user));
 
 
-let user = {name:"rema",age:20}
-Object.entries(user).forEach(([Key, value]) =>{
-    console.log(entry);
+// let user = {name:"rema",age:20}
+// Object.entries(user).forEach(([Key, value]) =>{
+//     console.log(entry);
     
-}
+// }
 
-);
+// );
+
+let user = {
+    name: "abhinav",
+    greet:function(){
+        console.log(`heloo(this.name)`);
+        
+    }
+}
+console.log(user.name);
+user.greet()
+
 
 
 
