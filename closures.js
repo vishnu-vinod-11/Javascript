@@ -1,29 +1,41 @@
-// function house() {
-//     let room = "pillow";
+function house() {
+    let room = "pillow";
 
-//     function bed () {
-//         console.log(room);
+    function bed () {
+        console.log(room);
+        
+    }
+
+    return bed;
+
+}
+let result = house()
+result();
+
+// closure
+
+// function outer (){
+//     let inner = "50"
+//     function num () {
+//         console.log(inner);
         
 //     }
 
-//     return bed;
-
+//     return num;
 // }
-// let result = house()
-// result();
+// let res = outer()
+// res ();
 
-function outer() {
-    let num = 40;
+function outer(){
+    let a =20;
 
     function inner(){
-        num++;
-        console.log(num);
+        console.log(a);
         
     }
     return inner;
 
 }
-let result = outer();
 
-result();
-result();
+let result1 = outer();
+result1();
