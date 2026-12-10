@@ -1,6 +1,7 @@
 function saveData (){
     let name = "vishnnu"
     sessionStorage.setItem("name",name)
+    sessionStorage.setItem("age",20)
 
     console.log("data saved");
     
