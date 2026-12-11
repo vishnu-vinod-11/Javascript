@@ -37,6 +37,9 @@ para2.style.textAlign ="justify"
 
 document.body.appendChild(para2)
 
+
+
+function dispalyfruits(){
 let fruits = ["apple","orange","kiwi","banana","passion fruit","strawberry"]
 
 let fruitlistElement = document.querySelector("ul")
@@ -47,6 +50,8 @@ fruits.forEach(fruit=>{
 }
 
 )
+
+}
 
 
 
