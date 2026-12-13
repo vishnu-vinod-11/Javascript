@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h2 class="head">student management system</h2>
+    <form action="" class="information" id="studentForm">
+        <input type="hidden" id="editIndex">
+
+
+        <input type="text" placeholder="name" id="name">
+        <input type="email" placeholder="email" id="email">
+        <input type="text" placeholder="roll no:" id="roll">
+        <input type="text" placeholder="subject" id="subject">
+        <button type="submit">save</button>
+    </form>
+
+    
+
+    <table border="1" class="tab">
+        <thead>
+        <tr class="datas">
+            <th>NAME</th>
+            <th>EMAIL</th>
+            <th>ROLL</th>
+            <th>Subject</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="studentTable">
+
+        </tbody>
+    </table>
+    <script src="./script.js"></script>
+</body>
+</html>

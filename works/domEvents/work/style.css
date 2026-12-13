@@ -1,0 +1,17 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card{
+    width: 200px;
+    height: 200px;
+    background-color: lightgray;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+}
+
