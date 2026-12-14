@@ -7,9 +7,11 @@
     
 // }
 
-const num = 8
-if(num%2){
+const num = 89
+if (num%2 === 0){
+    console.log("Even number")
+}else{
     console.log("odd number");
     
-}else if(num%3) {console.log("even number");
 }
+
