@@ -42,13 +42,30 @@
 
 // finding factorial number
 
-let num = 4;
-let factorial = 1;
+// let num = 4;
+// let factorial = 1;
 
-for (let i =1; i<= num; i++){
-    factorial = factorial * i;
+// for (let i =1; i<= num; i++){
+//     factorial = factorial * i;
+// }
+// console.log(factorial);
+
+
+// finding palindrome
+
+let number = 126;
+let original = number;
+let reversed = 0;
+
+while (number > 0) {
+    let digit = number % 10;
+    reversed = reversed * 10 + digit;
+    number = Math.floor(number / 10);
 }
-console.log(factorial);
 
-
+if (original === reversed) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
 
