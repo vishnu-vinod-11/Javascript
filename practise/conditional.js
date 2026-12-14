@@ -22,21 +22,33 @@
 
 // printing all prime numbers 
 
-for (let number = 2; number<=100;number++){
-    let isPrime = true;
+// for (let number = 2; number<=100;number++){
+//     let isPrime = true;
 
-    for (let divisor =2; divisor < number; divisor++){
-        if (number % divisor === 0){
-            isPrime = false;
-            break;
+//     for (let divisor =2; divisor < number; divisor++){
+//         if (number % divisor === 0){
+//             isPrime = false;
+//             break;
 
-        }
-    }
-    if (isPrime){
-    console.log(number);
-}
+//         }
+//     }
+//     if (isPrime){
+//     console.log(number);
+// }
 
     
+// }
+
+
+// finding factorial number
+
+let num = 4;
+let factorial = 1;
+
+for (let i =1; i<= num; i++){
+    factorial = factorial * i;
 }
+console.log(factorial);
+
 
 
