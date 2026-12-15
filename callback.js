@@ -19,3 +19,49 @@ function greet(){
     
 }
 morning(greet)
+
+function step1(callback){
+    setTimeout(()=>{
+        console.log("step one called");
+        callback()
+        
+        
+    },1000
+
+    )
+}
+
+function step2(callback){
+    setTimeout(()=>{
+        console.log("step two called");
+        callback()
+        
+    },1000
+        
+    )
+}
+
+function step3(callback){
+    setTimeout(()=>{
+        console.log("step three  called");
+        callback()
+        
+    },1000
+
+    )
+}
+
+step1 (
+    ()=>{
+        step2(
+            ()=>{
+                step3(
+                    ()=>{
+                        console.log("all ateps are cleared");
+                        
+                    }
+                )
+            }
+        )
+    }
+)
