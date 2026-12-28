@@ -1,0 +1,18 @@
+.title{
+    
+    font-size: 30px;
+}
+.btns{
+    
+    background-color: green;
+    color: white;
+    margin: auto;
+    font-size: 20px;
+    padding: 12px;
+    border-radius: 5px;
+}
+.btns:hover{
+    background-color: red;
+    
+}
+
