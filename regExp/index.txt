@@ -1,0 +1,15 @@
+Regular Expression
+
+Symbol	Meaning
+\d	Digit
+\D	Non-digit
+\w	Word character
+\s	Whitespace
++	One or more
+*	Zero or more
+?	Zero or one
+{10}	Exactly 10 times
+[A-Z]	Uppercase letters
+^	Beginning
+$	Ending
+i	Ignore case
